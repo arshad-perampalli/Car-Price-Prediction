@@ -2,6 +2,9 @@
 
 **Predict car selling prices using a simple Linear Regression model and a Streamlit web app.**
 
+🔗 Live Demo: **[Car Price Prediction – Live Application](https://car-price-prediction-ngk92qkjcorcs97gny7e7b.streamlit.app/)**
+
+
 ---
 
 ## Project Overview
