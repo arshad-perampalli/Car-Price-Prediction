@@ -34,7 +34,9 @@ body { background-color:#0e1117; color:white; }
 """, unsafe_allow_html=True)
 
 
-data_raw = pd.read_csv(r"E:\Arshad\Almimin labs\Task3\car data.csv")
+data_raw = pd.read_csv(
+    'https://raw.githubusercontent.com/arshad-perampalli/Car-Price-Prediction/8d94220eeaa145235b274a0c1fe5b84606d726bb/car%20data.csv'
+)
 
 
 car_names = sorted(data_raw["Car_Name"].dropna().unique())
