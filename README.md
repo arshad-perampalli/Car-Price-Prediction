@@ -60,4 +60,7 @@ The app uses `pd.get_dummies(..., drop_first=True)` to encode categorical variab
 ## Model & Metrics
 - **Model:** sklearn.linear_model.LinearRegression
 - **Training:** model is trained on the entire dataset 
-- **Reported metrics:** R², MAE, RMSE 
+- **Reported metrics:** R², MAE, RMSE
+
+## Dashboard
+ ![Input Form](https://github.com/arshad-perampalli/Car-Price-Prediction/blob/ecef8fca2ced46c331f86ce229a7448a14137aaf/output.png?raw=true)
